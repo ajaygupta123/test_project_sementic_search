@@ -1,0 +1,10 @@
+openai
+pytest
+python-dotenv
+requests
+sentence-transformers
+scikit-learn
+gensim
+nltk
+rank_bm25
+numpy
